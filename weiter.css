@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  font-size: 1.2rem;
+  font-family: cursive;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)),
+    url("/probe/klass.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+
+  --text-color: #ddd;
+  --primary-color: rgb(174, 219, 12);
+}
+
+.more {
+  display: flex;
+  width: 95%;
+}
+
+.read-container {
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  height: fit-content;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.titel {
+  color: var(--primary-color);
+  font-size: 3rem;
+  margin-top: 3rem;
+  border-bottom: solid 2px var(--text-color);
+  width: fit-content;
+}
+
+.read-more {
+  font-size: 0.8rem;
+  margin-top: 2rem;
+  color: var(--text-color);
+}
+
+.back {
+  display: flex;
+  margin-top: 6rem;
+  font-size: 0.8rem;
+  width: fit-content;
+  color: var(--primary-color);
+  text-decoration: none;
+  padding: 1rem 1.5rem;
+  background: darkgreen;
+  border-radius: 10px;
+}
+
+.back:hover {
+  color: var(--text-color);
+  background-color: blue;
+}
+
+@media only screen and (min-width: 600px) {
+  .titel {
+    font-size: 3.5rem;
+  }
+
+  .back,
+  .read-more {
+    font-size: 1.2rem;
+  }
+}
+
+@media only screen and (min-width: 1000px) {
+  .back,
+  .read-more {
+    font-size: 1.8rem;
+  }
+
+  .titel {
+    font-size: 4rem;
+  }
+}
